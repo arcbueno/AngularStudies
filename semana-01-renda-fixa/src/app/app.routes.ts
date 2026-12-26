@@ -11,5 +11,9 @@ export const routes: Routes = [
     canActivate: [ativoExisteGuard],
     loadComponent: () => import('./pages/ativo-detalhe/ativo-detalhe').then((m) => m.AtivoDetalhe),
   },
+  {
+    path: 'novo',
+    loadComponent: () => import('./pages/ativos-form/ativos-form').then((m) => m.AtivosForm),
+  },
   { path: '**', redirectTo: '' },
 ];

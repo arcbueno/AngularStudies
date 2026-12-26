@@ -1,0 +1,25 @@
+<form [formGroup]="form" (ngSubmit)="aoSalvar()">
+  <div>
+    <label for="nome">Nome:</label>
+    <input id="nome" formControlName="nome" />
+  </div>
+  <div>
+    <label for="tipo">Tipo:</label>
+    <select id="tipo" formControlName="tipo">
+      <option value="CDB">CDB</option>
+      <option value="LC">LC</option>
+      <option value="LCA">LCA</option>
+    </select>
+  </div>
+  <div>
+    <label for="taxa">Taxa:</label>
+    <input id="taxa" formControlName="taxa" />
+  </div>
+  <div>
+    <label for="liquidezDiaria">Liquidez Diária:</label>
+    <input id="liquidezDiaria" type="checkbox" formControlName="liquidezDiaria" />
+  </div>
+  <button type="submit" [disabled]="form.invalid">Salvar</button> @if (form.invalid) { <p>Formulário inválido</p>
+  {{form.errors}}
+  }
+</form>

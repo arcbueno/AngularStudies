@@ -66,10 +66,10 @@ Ao gerar exemplos, sugerir código ou revisar soluções do aluno, siga **obriga
 
 ### Semana 3: RxJS, HTTP e Formulários Tipados
 **Objetivo:** Integrar com APIs reais, tratar erros de forma global e construir formulários robustos.
-* [ ] **3.1 RxJS Essencial:** Operadores práticos (`map`, `filter`, `tap`, `switchMap`, `catchError`, `debounceTime`).
+* [x] **3.1 RxJS Essencial:** Operadores práticos (`map`, `filter`, `tap`, `switchMap`, `catchError`, `debounceTime`).
 * [ ] **3.2 Ponte RxJS ↔ Signals:** `toSignal()` e `toObservable()`.
-* [ ] **3.3 HttpClient & Interceptors:** `provideHttpClient(withInterceptors([...]))` e criação de interceptor funcional para token e tratamento global de erros.
-* [ ] **3.4 Reactive Forms Tipados:** `FormGroup`, `FormControl`, `Validators` customizados e validação assíncrona.
+* [x] **3.3 HttpClient & Interceptors:** `provideHttpClient(withInterceptors([...]))` e criação de interceptor funcional para token e tratamento global de erros.
+* [x] **3.4 Reactive Forms Tipados:** `FormGroup`, `FormControl`, `Validators` customizados e validação assíncrona.
 * **Mini-entrega 3:** Conectar o projeto a uma API real (ex.: FastAPI/Spring Boot ou API pública), adicionar formulário tipado de cadastro/simulação e um interceptor de erro.
 
 ### Semana 4: Arquitetura de Escala, Testes e Performance
