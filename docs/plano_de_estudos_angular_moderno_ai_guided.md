@@ -74,10 +74,10 @@ Ao gerar exemplos, sugerir código ou revisar soluções do aluno, siga **obriga
 
 ### Semana 4: Arquitetura de Escala, Testes e Performance
 **Objetivo:** Elevar o código ao padrão de produção e nível sênior.
-* [ ] **4.1 Arquitetura Feature-first:** Organizar em `core/`, `shared/`, `features/`, aplicando separação *Smart vs. Dumb Components* (Container vs. Presentational).
-* [ ] **4.2 Estado Escalável:** Avaliar quando `Service + Signals` basta vs. quando adotar **NgRx SignalStore**.
-* [ ] **4.3 Testes Unitários:** Escrever testes de serviços, regras de negócio e componentes (Jest/Vitest ou Jasmine/Karma).
-* [ ] **4.4 Performance:** Aplicar `ChangeDetectionStrategy.OnPush` combinado com Signals para evitar re-renders desnecessários.
+* [x] **4.1 Arquitetura Feature-first:** Organizar em `core/`, `shared/`, `features/`, aplicando separação *Smart vs. Dumb Components* (Container vs. Presentational).
+* [x] **4.2 Estado Escalável:** Avaliar quando `Service + Signals` basta vs. quando adotar **NgRx SignalStore**.
+* [x] **4.3 Testes Unitários:** Escrever testes de serviços, regras de negócio e componentes (Jest/Vitest ou Jasmine/Karma).
+* [x] **4.4 Performance:** Aplicar `ChangeDetectionStrategy.OnPush` combinado com Signals para evitar re-renders desnecessários.
 * **Mini-entrega 4:** Pequeno app completo (ex.: módulo web do *TeachyApp* ou dashboard de investimentos) com camadas bem definidas, interceptors, rotas lazy e testes unitários.
 
 ---

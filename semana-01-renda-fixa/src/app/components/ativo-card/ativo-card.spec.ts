@@ -12,6 +12,12 @@ describe('AtivoCard', () => {
 
     fixture = TestBed.createComponent(AtivoCard);
     component = fixture.componentInstance;
+    fixture.componentRef.setInput('ativo', {
+      id: 1,
+      nome: 'Ativo Teste',
+      tipo: 'Ações',
+      valor: 1000,
+    });
     await fixture.whenStable();
   });
 

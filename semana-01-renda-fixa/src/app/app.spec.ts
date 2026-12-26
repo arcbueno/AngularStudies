@@ -1,12 +1,18 @@
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
+import { APP_VERSION } from './tokens';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
-    })
-      .compileComponents();
+      providers: [
+        {
+          provide: APP_VERSION,
+          useValue: '1.0.0',
+        },
+      ],
+    }).compileComponents();
   });
 
   it('should create the app', () => {
@@ -19,6 +25,6 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, semana-01-renda-fixa');
+    expect(compiled.querySelector('p')?.textContent).toContain('Versão da aplicação: 1.0.0');
   });
 });
