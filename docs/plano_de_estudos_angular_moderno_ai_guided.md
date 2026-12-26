@@ -58,10 +58,10 @@ Ao gerar exemplos, sugerir código ou revisar soluções do aluno, siga **obriga
 
 ### Semana 2: Injeção de Dependência, Serviços e Roteamento
 **Objetivo:** Estruturar a aplicação com separação de responsabilidades e navegação lazy-loaded.
-* [ ] **2.1 Serviços e DI Nativa:** `@Injectable({ providedIn: 'root' })`, uso de `inject()`.
+* [x] **2.1 Serviços e DI Nativa:** `@Injectable({ providedIn: 'root' })`, uso de `inject()`.
 * [ ] **2.2 Hierarquia e Abstração:** Entender injetores (root vs. componente vs. rota) e `InjectionToken` para abstrair interfaces/repositórios (Clean Architecture).
 * [ ] **2.3 Roteamento:** Configuração em `app.routes.ts` com `loadComponent` (lazy loading), parâmetros de rota e *Resolvers*.
-* [ ] **2.4 Proteção de Rotas:** Route Guards funcionais (`canActivate`).
+* [x] **2.4 Proteção de Rotas:** Route Guards funcionais (`canActivate`).
 * **Mini-entrega 2:** Separar a entrega da Semana 1 em duas rotas (`lista` e `detalhe/:id`), extraindo os dados e lógica para um `Service` injetado via `inject()`.
 
 ### Semana 3: RxJS, HTTP e Formulários Tipados

@@ -1,14 +1,3 @@
-<div style="display: flex; flex-direction: row; gap: 4px;">
-  @for (item of tiposAtivoFiltro; track $index) {
-  <button (click)="filtroTipo.set( item )"> {{ item }} </button>
-  }
-</div>
-
-@for (item of ativosFiltrados(); track item.id) {
-<app-ativo-card [ativo]="item" (selecionar)="aoSelecionar($event)" />
-}
-@empty {
-<p> Nenhum ativo encontrado. </p>
-}
-
+<!-- final da página -->
 <router-outlet />
+<p> Versão da aplicação: {{ appVersion }} </p>

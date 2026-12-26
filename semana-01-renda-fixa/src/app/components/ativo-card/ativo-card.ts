@@ -9,6 +9,6 @@ import { Ativo } from '../../../models/ativo.model';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AtivoCard {
-  ativo = input.required<Ativo>();
+  ativo = input.required<Ativo | undefined>();
   selecionar = output<Ativo>();
 }

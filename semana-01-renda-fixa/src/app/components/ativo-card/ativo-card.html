@@ -1,9 +1,14 @@
 <div style="display: flex; flex-direction: row; gap: 4px;">
-  <p> {{ ativo().nome }} </p>
-  @if (ativo().liquidezDiaria) {
+  @if(ativo() === undefined) {
+  <p> Ativo não encontrado. </p>
+  }
+
+  @else {
+  <p> {{ ativo()!.nome }} </p>
+  @if (ativo()!.liquidezDiaria) {
   <p> | Liquidez diária </p>
   }
-  @switch (ativo().tipo) {
+  @switch (ativo()!.tipo) {
   @case ('CDB') {
   <p> | CDB </p>
   }
@@ -14,6 +19,7 @@
   <p> | Tesouro Direto </p>
   }
   }
-  <button style="background-color: gray; color: white; border: none; cursor: pointer; border-radius: 10px; "
-    (click)="selecionar.emit(ativo())">✅</button>
+  <button style="border: none; cursor: pointer; border-radius: 10px; padding: 0px; padding-bottom: 0px"
+    (click)="selecionar.emit(ativo()!)">⤵️</button>
+  }
 </div>
